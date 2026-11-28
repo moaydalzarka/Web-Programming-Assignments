@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Compass Game</h1>
+    <p>
+        The direction letters on the compass are scrambled. Press the arrows to properly position the direction letters.
+    To enter the letters manually, click <em>Restart</em>, enter the letters in the boxes, and click <em>Update</em>.
+    </p>
+
+    <div id="compass-board">
+    <div>
+      <div><button type="button" id="swap-top-left" class="diagonal" title="Swap top and left">&harr;</button></div>
+      <div id="dir-top" class="direction">E</div>
+      <div></div>
+    </div>
+    <div>
+      <div id="dir-left" class="direction">W</div>
+      <div></div>
+      <div id="dir-right" class="direction">S</div>
+    </div>
+    <div>
+      <div></div>
+      <div id="dir-bottom" class="direction">N</div>
+      <div><button type="button" id="swap-bottom-right" class="diagonal" title="Swap bottom and right">&harr;</button></div>
+    </div>
+  </div>
+
+    <div class="controls">
+        <p>
+            <button type="button" id="restart-btn">Restart</button>
+        </p>
+        <p>
+            Top: <input type="text" id="input-top" size="1" maxlength="1" disabled/>
+            Left: <input type="text" id="input-left" size="1" maxlength="1" disabled/>
+            Right: <input type="text" id="input-right" size="1" maxlength="1" disabled/>
+            Bottom: <input type="text" id="input-bottom" size="1" maxlength="1" disabled />
+            <button type="button" id="update-btn" disabled>Update</button>
+        </p>
+    </div>
+</body>
+</html>

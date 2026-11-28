@@ -1,0 +1,45 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  margin: 24px;
+}
+
+#compass-board {
+  display: table;
+  margin: 20px 0;
+  border-collapse: collapse;
+}
+
+#compass-board > div {
+  display: table-row;
+}
+
+#compass-board > div > div {
+  display: table-cell;
+  width: 44px;
+  height: 44px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.direction {
+  font-size: 24px;
+  font-weight: bold;
+  color: #b91c1c;
+}
+
+#compass-board button {
+  font-size: 18px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.diagonal {
+  transform: rotate(-45deg);
+}
+
+.controls input[type="text"] {
+  width: 19px;
+  text-align: center;
+  margin-right: 10px;
+  text-transform: uppercase;
+}

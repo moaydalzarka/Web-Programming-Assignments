@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Username</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="card">
+        <h1>Create Username</h1>
+        <form id="signup-form" novalidate>
+            <label for="username">Username:</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                minlength="5"
+                placeholder="Enter Username"
+                autocomplete="off"
+            />
+            <div id="feedback" class="feedback" aria-live="polite"></div>
+            <button type="submit" id="submit-btn" disabled>Submit</button>
+        </form>
+    </div>
+</body>
+</html>
